@@ -1,10 +1,10 @@
 [VidCoder](http://vidcoder.net/) is an open-source DVD/Blu-ray ripping and video transcoding application for Windows. It uses HandBrake as its encoding engine.
 
-Latest Stable: 1.5.33
-[Release Notes](https://github.com/RandomEngy/VidCoder/releases/tag/v1.5.33)
+[Latest Stable: 3.16 Download](https://github.com/RandomEngy/VidCoder/archive/v3.16.zip)<br>
+[Release Notes](https://github.com/RandomEngy/VidCoder/releases/tag/v3.16)
 
-Latest Beta: 2.16
-[Release Notes](https://github.com/RandomEngy/VidCoder/releases/tag/v2.16-beta)
+[Latest Beta: 4.12 Download](https://github.com/RandomEngy/VidCoder/archive/v4.12-beta.zip)<br>
+[Release Notes](https://github.com/RandomEngy/VidCoder/releases/tag/v4.12-beta)
 
 Feature List
 
